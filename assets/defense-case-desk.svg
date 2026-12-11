@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Case file and investigation notes</title>
+  <desc id="desc">Original top-down illustration of a case file and magnifying glass in red and black.</desc>
+  <defs>
+    <linearGradient id="desk" x2="1" y2="1"><stop stop-color="#38282a"/><stop offset="1" stop-color="#101011"/></linearGradient>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#eee9e4"/><stop offset="1" stop-color="#c7c0ba"/></linearGradient>
+    <radialGradient id="lamp"><stop stop-color="#ef343b" stop-opacity=".24"/><stop offset="1" stop-color="#ef343b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#desk)" d="M0 0h1600v900H0z"/><circle cx="1160" cy="310" r="390" fill="url(#lamp)"/>
+  <path d="M160 112h740v680H160z" fill="#9d242c" opacity=".8" transform="rotate(-5 530 452)"/>
+  <path d="M190 78h700v680H190z" fill="url(#paper)"/>
+  <path d="M230 126h322v24H230zm0 49h568v8H230zm0 28h493v8H230zm0 81h470v10H230zm0 30h530v8H230zm0 28h460v8H230z" fill="#777271" opacity=".64"/>
+  <path d="M230 420h215v150H230z" fill="#beb6af"/>
+  <path d="m250 542 52-65 38 29 45-61 41 92z" fill="#665b5b"/>
+  <path d="M230 608h530v8H230zm0 27h455v8H230z" fill="#777271" opacity=".64"/>
+  <path d="m805 132 476 126-108 407-476-126z" fill="#e9e4df"/>
+  <path d="m836 178 338 90-8 29-338-90zm-18 68 386 103-8 27-386-103zm-20 73 260 69-8 28-260-69zm-25 91 290 77-8 27-290-77z" fill="#777271" opacity=".68"/>
+  <path d="m1100 522 230-318 47 34-230 318z" fill="#c9232b"/>
+  <path d="m1139 554 230-318 29 21-230 318z" fill="#5b2428"/>
+  <circle cx="1195" cy="315" r="135" fill="#101011" fill-opacity=".08" stroke="#c9232b" stroke-width="20"/>
+  <circle cx="1195" cy="315" r="116" fill="none" stroke="#ef343b" stroke-opacity=".68" stroke-width="5"/>
+  <circle cx="1195" cy="315" r="83" fill="none" stroke="#ef343b" stroke-opacity=".22" stroke-width="2"/>
+  <path d="m1300 417 164 138-35 42-164-138z" fill="#c9232b"/><circle cx="1300" cy="417" r="10" fill="#f48b8f"/>
+</svg>

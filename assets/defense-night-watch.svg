@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">A city under observation</title>
+  <desc id="desc">Original illustrated night skyline framed by an observation window, in Defense red and black.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#3b2024"/><stop offset="1" stop-color="#101011"/></linearGradient>
+    <linearGradient id="pane" x2="1" y2="1"><stop stop-color="#49282b"/><stop offset="1" stop-color="#171719"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ef343b" stop-opacity=".42"/><stop offset="1" stop-color="#ef343b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v900H0z"/>
+  <circle cx="1160" cy="275" r="320" fill="url(#glow)"/>
+  <circle cx="1160" cy="275" r="56" fill="#ef343b" opacity=".86"/>
+  <path fill="#321d20" d="M0 540 170 470l120 58 150-145 170 154 145-97 160 102 160-185 160 147 155-92 210 118v370H0z"/>
+  <path fill="#191719" d="m0 660 170-96 132 82 164-194 128 133 139-95 159 137 130-202 145 121 132-109 401 130v333H0z"/>
+  <g fill="#ef343b" opacity=".72">
+    <path d="M188 612h12v28h-12zm36-16h12v28h-12zm-36 58h12v28h-12zm235-131h13v30h-13zm35 16h13v30h-13zm-35 42h13v30h-13zm267 0h12v28h-12zm36-18h12v28h-12zm-36 58h12v28h-12zm296-68h13v30h-13zm36 18h13v30h-13zm-36 44h13v30h-13zm299-31h13v30h-13z"/>
+  </g>
+  <path fill="#0b0b0c" d="M0 766h1600v134H0z"/>
+  <path d="M0 800h1600M0 845h1600" stroke="#ef343b" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M1010 900V668l98-96 99 96v232" fill="url(#pane)" stroke="#ef343b" stroke-opacity=".44" stroke-width="3"/>
+  <path d="M1108 572v328m-98-165h197" stroke="#ef343b" stroke-opacity=".3" stroke-width="3"/>
+  <circle cx="1110" cy="690" r="90" fill="none" stroke="#ef343b" stroke-opacity=".4" stroke-width="3"/>
+  <circle cx="1110" cy="690" r="58" fill="none" stroke="#f3f0ed" stroke-opacity=".18" stroke-width="2"/>
+</svg>
