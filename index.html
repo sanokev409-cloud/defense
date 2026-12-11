@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101011">
+    <meta name="description" content="Defense Private Investigations offers discreet investigative support across Borivali, Indiranagar, Hyderabad and Chennai. Call +91 84319 01998.">
+    <meta property="og:title" content="Defense Private Investigations">
+    <meta property="og:description" content="Professional investigative support. Discreet by nature. Clear by design.">
+    <meta property="og:type" content="website">
+    <title>Defense Private Investigations | Discreet. Decisive. Professional.</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        color-scheme: dark;
+        --black: #101011;
+        --black-soft: #171719;
+        --black-deep: #0b0b0c;
+        --red: #ef343b;
+        --red-dark: #c9232b;
+        --white: #f3f0ed;
+        --muted: #aaa7a7;
+        --line: rgba(243, 240, 237, .13);
+        --body: "DM Sans", sans-serif;
+        --display: "Manrope", sans-serif;
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body { margin: 0; background: var(--black); color: var(--white); font: 15px/1.7 var(--body); }
+      a { color: inherit; text-decoration: none; }
+      img { display: block; max-width: 100%; }
+      button, a, summary { -webkit-tap-highlight-color: transparent; }
+      :focus-visible { outline: 2px solid var(--red); outline-offset: 4px; }
+      .container { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+      h1, h2, h3 { font-family: var(--display); }
+      h1, h2, h3, p { margin-top: 0; }
+      h2 { margin-bottom: 16px; font-size: clamp(32px, 4vw, 48px); line-height: 1.1; letter-spacing: -.045em; }
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--red);
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: .2em;
+        text-transform: uppercase;
+      }
+      .eyebrow::before { width: 23px; height: 1px; background: currentColor; content: ""; }
+      .muted { color: var(--muted); }
+      .skip-link { position: absolute; top: -50px; left: 12px; z-index: 20; padding: 8px 12px; background: var(--white); color: var(--black); }
+      .skip-link:focus { top: 12px; }
+
+      .topline { border-bottom: 1px solid var(--line); background: var(--black-deep); color: #c2bfc0; font-size: 10px; letter-spacing: .1em; }
+      .topline .container { display: flex; min-height: 35px; align-items: center; justify-content: space-between; gap: 16px; }
+      .topline a:hover, .nav-links a:hover, .footer-links a:hover { color: var(--red); }
+
+      header { position: relative; z-index: 5; border-bottom: 1px solid var(--line); background: rgba(16, 16, 17, .96); backdrop-filter: blur(14px); }
+      .navigation { display: flex; min-height: 80px; align-items: center; justify-content: space-between; gap: 22px; }
+      .brand { display: inline-flex; align-items: center; gap: 11px; }
+      .brand-mark { width: 43px; height: 43px; }
+      .brand-name { font: 800 16px/1 var(--display); letter-spacing: .12em; }
+      .brand-sub { margin-top: 6px; color: var(--muted); font-size: 8px; letter-spacing: .21em; text-transform: uppercase; }
+      .nav-links { display: flex; align-items: center; gap: clamp(15px, 2.5vw, 28px); color: #d7d3d3; font-size: 12px; }
+      .button {
+        display: inline-flex;
+        min-height: 46px;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        padding: 0 19px;
+        border: 1px solid var(--red);
+        background: var(--red);
+        color: #fff;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: .045em;
+        transition: .2s ease;
+      }
+      .button:hover { border-color: var(--red); background: transparent; color: #ff6a70; }
+      .button-outline { border-color: rgba(243, 240, 237, .38); background: transparent; color: var(--white); }
+      .button-outline:hover { border-color: var(--red); color: #ff6a70; }
+      .mobile-menu { display: none; }
+
+      .hero {
+        position: relative;
+        min-height: 630px;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        background: var(--black-deep);
+      }
+      .hero::before {
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(90deg, rgba(10, 10, 11, .97) 0%, rgba(10, 10, 11, .84) 45%, rgba(10, 10, 11, .22) 100%),
+          linear-gradient(0deg, rgba(10, 10, 11, .68), transparent 45%),
+          url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2000&q=85") center 48% / cover;
+        content: "";
+      }
+      .hero-content { position: relative; z-index: 1; width: min(680px, 100%); padding-block: 96px; }
+      .hero h1 { margin: 20px 0 18px; font-size: clamp(50px, 7.5vw, 88px); font-weight: 600; line-height: .98; letter-spacing: -.065em; }
+      .hero h1 span { color: var(--red); }
+      .hero-copy { max-width: 530px; margin-bottom: 28px; color: #c5c2c2; font-size: 16px; }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+      .hero-note { display: flex; align-items: center; gap: 9px; margin-top: 30px; color: #c8c3c4; font-size: 10px; letter-spacing: .08em; }
+      .hero-note::before { width: 7px; height: 7px; border-radius: 50%; background: var(--red); box-shadow: 0 0 12px rgba(239, 52, 59, .8); content: ""; }
+
+      .coverage { border-block: 1px solid var(--line); background: var(--black-soft); }
+      .coverage-row { display: grid; grid-template-columns: 1fr 2fr; align-items: center; gap: 24px; min-height: 92px; padding-block: 16px; }
+      .coverage-label { color: #ff656c; font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+      .locations { display: flex; flex-wrap: wrap; gap: 9px; }
+      .locations span { padding: 7px 12px; border: 1px solid var(--line); color: #e4e0e0; font-size: 11px; }
+
+      section { padding-block: 94px; }
+      .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 39px; }
+      .section-heading h2 { max-width: 560px; margin: 13px 0 0; }
+      .section-heading > p { max-width: 465px; margin-bottom: 0; color: var(--muted); }
+      .services { background: var(--black-deep); }
+      .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .service-card { min-height: 260px; padding: 25px; border: 1px solid var(--line); background: var(--black); transition: transform .2s, border-color .2s; }
+      .service-card:hover { transform: translateY(-4px); border-color: rgba(239, 52, 59, .65); }
+      .service-number { color: #ff656c; font: 700 10px var(--display); letter-spacing: .15em; }
+      .service-icon { display: grid; width: 42px; height: 42px; place-items: center; margin: 23px 0; border: 1px solid rgba(239, 52, 59, .48); color: #ff656c; font: 600 18px var(--display); }
+      .service-card h3 { margin-bottom: 9px; font-size: 17px; }
+      .service-card p { margin-bottom: 0; color: var(--muted); font-size: 12px; }
+      .service-card a { display: inline-block; margin-top: 15px; color: #ff656c; font-size: 11px; font-weight: 700; }
+      .service-card a:hover { color: var(--white); }
+
+      .about-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 8%; }
+      .about-visual { position: relative; min-height: 470px; }
+      .about-visual img:first-child { position: absolute; inset: 0 12% 11% 0; width: 82%; height: 88%; object-fit: cover; filter: saturate(.68); }
+      .about-visual img:last-child { position: absolute; right: 0; bottom: 0; width: 43%; height: 38%; border: 8px solid var(--black); object-fit: cover; }
+      .about-text p { color: var(--muted); }
+      .values { display: grid; gap: 11px; margin: 22px 0 27px; padding: 0; list-style: none; }
+      .values li { display: flex; gap: 11px; color: #e0dddd; font-size: 12px; }
+      .values li::before { color: var(--red); content: "◆"; font-size: 9px; }
+
+      .gallery { padding-top: 77px; background: var(--black-soft); }
+      .gallery-grid { display: grid; grid-template-columns: 1.15fr 1fr 1fr; grid-template-rows: 220px 180px; gap: 11px; }
+      .gallery-item { position: relative; overflow: hidden; background: var(--black); }
+      .gallery-item:first-child { grid-row: span 2; }
+      .gallery-item img { width: 100%; height: 100%; object-fit: cover; opacity: .8; transition: transform .5s, opacity .3s; }
+      .gallery-item:hover img { transform: scale(1.05); opacity: 1; }
+      .gallery-item::after { position: absolute; inset: 42% 0 0; background: linear-gradient(transparent, rgba(8, 8, 9, .8)); content: ""; }
+      .gallery-item figcaption { position: absolute; z-index: 1; right: 15px; bottom: 13px; left: 15px; color: #fff; font: 600 10px var(--display); letter-spacing: .1em; text-transform: uppercase; }
+
+      .process { background: var(--black); }
+      .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 38px; }
+      .process-step { padding-top: 17px; border-top: 1px solid rgba(239, 52, 59, .55); }
+      .process-step span { color: #ff656c; font-size: 10px; font-weight: 700; letter-spacing: .15em; }
+      .process-step h3 { margin: 13px 0 7px; font-size: 16px; }
+      .process-step p { max-width: 220px; margin: 0; color: var(--muted); font-size: 12px; }
+
+      .faq { background: var(--black-deep); }
+      .faq-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 9%; }
+      .faq-intro p { max-width: 360px; color: var(--muted); }
+      .faq-list { border-top: 1px solid var(--line); }
+      .faq-list details { border-bottom: 1px solid var(--line); }
+      .faq-list summary { position: relative; padding: 19px 36px 19px 0; cursor: pointer; font: 600 14px var(--display); list-style: none; }
+      .faq-list summary::-webkit-details-marker { display: none; }
+      .faq-list summary::after { position: absolute; top: 17px; right: 2px; color: var(--red); content: "+"; font: 400 21px var(--display); }
+      .faq-list details[open] summary::after { content: "−"; }
+      .faq-list details p { max-width: 580px; margin: -4px 0 19px; color: var(--muted); font-size: 12px; }
+
+      .contact { background: var(--black); }
+      .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 9%; }
+      .contact-copy h2 { margin-top: 15px; }
+      .contact-copy > p { max-width: 430px; color: var(--muted); }
+      .phone-number { display: inline-block; margin: 7px 0 20px; color: #ff656c; font: 600 clamp(25px, 3vw, 34px) var(--display); letter-spacing: -.035em; }
+      .phone-number:hover { color: var(--white); }
+      .contact-items { padding-top: 7px; }
+      .contact-row { display: grid; grid-template-columns: 130px 1fr; gap: 14px; padding: 17px 0; border-bottom: 1px solid var(--line); }
+      .contact-row strong { color: #ff656c; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; }
+      .contact-row span { color: #e0dddd; font-size: 12px; }
+      .disclaimer { margin-top: 22px; color: #999596; font-size: 10px; }
+
+      footer { padding-block: 24px; border-top: 1px solid var(--line); color: #999596; font-size: 10px; }
+      .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+      .footer-brand { color: var(--white); font-weight: 700; letter-spacing: .12em; }
+      .footer-links { display: flex; gap: 17px; }
+      .mobile-call { display: none; }
+
+      @media (max-width: 850px) {
+        .nav-links { gap: 15px; }
+        .nav-links a:nth-child(3) { display: none; }
+        .service-grid { grid-template-columns: repeat(2, 1fr); }
+        .about-layout { gap: 5%; }
+        .about-visual { min-height: 400px; }
+        .process-grid { grid-template-columns: repeat(2, 1fr); row-gap: 22px; }
+      }
+      @media (max-width: 600px) {
+        .container { width: min(100% - 36px, 520px); }
+        .topline .container { justify-content: center; min-height: 34px; }
+        .topline .topline-number { display: none; }
+        .navigation { min-height: 68px; }
+        .brand-mark { width: 38px; height: 38px; }
+        .brand-name { font-size: 14px; }
+        .nav-links { display: none; }
+        .mobile-menu { position: relative; display: block; }
+        .mobile-menu summary { padding: 9px 13px; border: 1px solid var(--line); cursor: pointer; font-size: 12px; list-style: none; }
+        .mobile-menu summary::-webkit-details-marker { display: none; }
+        .mobile-menu nav { position: absolute; top: calc(100% + 10px); right: 0; display: grid; min-width: 190px; gap: 0; padding: 7px 14px; border: 1px solid var(--line); background: var(--black-soft); box-shadow: 0 12px 30px #0008; }
+        .mobile-menu nav a { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+        .mobile-menu nav a:last-child { border-bottom: 0; color: #ff656c; }
+        .hero { min-height: 590px; }
+        .hero::before { background-position: 58% center; }
+        .hero-content { padding-block: 75px; }
+        .hero h1 { font-size: clamp(49px, 12.5vw, 68px); }
+        .hero-copy { font-size: 15px; }
+        .button { min-height: 43px; padding-inline: 14px; }
+        .coverage-row { grid-template-columns: 1fr; gap: 11px; padding-block: 18px; }
+        .locations { gap: 7px; }
+        section { padding-block: 71px; }
+        .section-heading { display: block; margin-bottom: 28px; }
+        .section-heading > p { margin-top: 14px; }
+        .service-grid { grid-template-columns: 1fr; gap: 10px; }
+        .service-card { min-height: 0; padding: 21px; }
+        .service-icon { margin-block: 17px; }
+        .about-layout { grid-template-columns: 1fr; gap: 35px; }
+        .about-visual { min-height: 330px; order: 2; }
+        .about-text { order: 1; }
+        .gallery { padding-top: 64px; }
+        .gallery-grid { grid-template-rows: 210px 150px 150px; gap: 8px; }
+        .gallery-item figcaption { right: 9px; bottom: 9px; left: 9px; font-size: 9px; }
+        .process-grid { gap: 14px; }
+        .process-step h3 { font-size: 14px; }
+        .process-step p { font-size: 11px; }
+        .faq-layout { grid-template-columns: 1fr; gap: 28px; }
+        .contact-layout { grid-template-columns: 1fr; gap: 25px; }
+        .contact-row { grid-template-columns: 105px 1fr; gap: 10px; }
+        .footer-row { flex-direction: column; align-items: flex-start; }
+        .mobile-call { position: fixed; right: 12px; bottom: 12px; left: 12px; z-index: 6; display: flex; justify-content: center; box-shadow: 0 8px 28px #0009; }
+        footer { padding-bottom: 78px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="topline">
+      <div class="container">
+        <span>PRIVATE INVESTIGATIVE SERVICES · INDIA</span>
+        <a class="topline-number" href="tel:+918431901998">+91 84319 01998</a>
+      </div>
+    </div>
+    <header>
+      <div class="navigation container">
+        <a class="brand" href="#home" aria-label="Defense Private Investigations home">
+          <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Defense shield and search mark">
+            <path d="M24 3 42 10v12c0 11-7.5 18.5-18 23C13.5 40.5 6 33 6 22V10L24 3Z" fill="none" stroke="#ef343b" stroke-width="2.5"/>
+            <circle cx="22" cy="21" r="7" fill="none" stroke="#f3f0ed" stroke-width="2"/>
+            <path d="m27 26 6 6M18 21h8m-4-4v8" fill="none" stroke="#f3f0ed" stroke-linecap="round" stroke-width="1.7"/>
+          </svg>
+          <span><span class="brand-name">DEFENSE</span><span class="brand-sub">Private Investigations</span></span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#approach">Our approach</a>
+          <a href="#faq">FAQs</a>
+          <a class="button" href="#contact">Contact us <span aria-hidden="true">↗</span></a>
+        </nav>
+        <details class="mobile-menu">
+          <summary>Menu</summary>
+          <nav aria-label="Mobile navigation">
+            <a href="#services">Services</a>
+            <a href="#approach">Our approach</a>
+            <a href="#locations">Service areas</a>
+            <a href="#faq">FAQs</a>
+            <a href="#contact">Contact us</a>
+          </div>
+        </details>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="container">
+          <div class="hero-content">
+            <span class="eyebrow">Discreet. Decisive. Professional.</span>
+            <h1>Answers bring<br><span>perspective.</span></h1>
+            <p class="hero-copy">When a personal or professional concern needs clarity, a considered first conversation can help you understand your options and decide what comes next.</p>
+            <div class="actions">
+              <a class="button" href="tel:+918431901998">Call +91 84319 01998 <span aria-hidden="true">↗</span></a>
+              <a class="button button-outline" href="#services">Explore services <span aria-hidden="true">↓</span></a>
+            </div>
+            <p class="hero-note">Private initial enquiries · Clear scope before action</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="coverage" id="locations" aria-labelledby="coverage-title">
+        <div class="container coverage-row">
+          <span class="coverage-label" id="coverage-title">Areas we serve</span>
+          <div class="locations"><span>Borivali</span><span>Indiranagar</span><span>Hyderabad</span><span>Chennai</span></div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="eyebrow">Our services</span><h2>Focused support for important questions.</h2></div>
+            <p>Every situation is different. We begin by listening and clarifying what you need to know, then discuss appropriate options and an agreed scope.</p>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <span class="service-number">01 / PERSONAL</span><div class="service-icon" aria-hidden="true">◎</div>
+              <h3>Personal investigations</h3><p>Discreet support for sensitive personal matters, approached with care and respect.</p>
+              <a href="#contact">Discuss an enquiry <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-number">02 / RELATIONSHIPS</span><div class="service-icon" aria-hidden="true">⌕</div>
+              <h3>Relationship concerns</h3><p>A private conversation to understand your concerns and explore reasonable next steps.</p>
+              <a href="#contact">Discuss an enquiry <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-number">03 / VERIFICATION</span><div class="service-icon" aria-hidden="true">✓</div>
+              <h3>Background verification</h3><p>Structured enquiries to help verify relevant information before an important decision.</p>
+              <a href="#contact">Discuss an enquiry <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-number">04 / BUSINESS</span><div class="service-icon" aria-hidden="true">▤</div>
+              <h3>Corporate due diligence</h3><p>Defined fact-finding support for workplace and business-related concerns.</p>
+              <a href="#contact">Discuss an enquiry <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-number">05 / ASSETS</span><div class="service-icon" aria-hidden="true">⌖</div>
+              <h3>Asset enquiries</h3><p>Appropriate, lawful information gathering to help clarify asset-related questions.</p>
+              <a href="#contact">Discuss an enquiry <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-number">06 / CONSULTATION</span><div class="service-icon" aria-hidden="true">↗</div>
+              <h3>Case consultation</h3><p>Not sure where to start? Talk through your situation before choosing how to proceed.</p>
+              <a href="#contact">Discuss an enquiry <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="approach">
+        <div class="container about-layout">
+          <div class="about-visual" aria-label="Private consultation and planning">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85" alt="Quiet modern office prepared for a private conversation" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1455390582262-044c87dcca6e?auto=format&fit=crop&w=800&q=85" alt="Open notebook and pen for careful planning" loading="lazy">
+          </div>
+          <div class="about-text">
+            <span class="eyebrow">A measured approach</span>
+            <h2>Professional support, with people in mind.</h2>
+            <p>Investigative enquiries can be personal and complex. We believe the first step should be a respectful conversation—not assumptions or pressure.</p>
+            <p>We clarify your objectives, discuss what may be appropriate, and agree the scope before work begins. Any work undertaken must comply with applicable law.</p>
+            <ul class="values">
+              <li>Listen carefully and understand the concern</li>
+              <li>Set clear expectations before proceeding</li>
+              <li>Handle conversations with discretion</li>
+            </ul>
+            <a class="button button-outline" href="#contact">Talk to our team <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="eyebrow">The details matter</span><h2 id="gallery-title">Calm thinking. Careful work.</h2></div>
+            <p>Patience, attention, and sound judgement help turn uncertainty into a clearer picture.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85" alt="City lights at dusk" loading="lazy"><figcaption>See the wider picture</figcaption></figure>
+            <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=900&q=85" alt="Notebook and research materials" loading="lazy"><figcaption>Notice the details</figcaption></figure>
+            <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85" alt="A quiet horizon over the sea" loading="lazy"><figcaption>Take a measured view</figcaption></figure>
+            <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=85" alt="A light-filled private meeting room" loading="lazy"><figcaption>Start with a conversation</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="process">
+        <div class="container">
+          <span class="eyebrow">How it works</span>
+          <h2>A clear path from question to next step.</h2>
+          <p class="muted">You stay in control of the decision at every stage.</p>
+          <div class="process-grid">
+            <article class="process-step"><span>STEP 01</span><h3>Reach out privately</h3><p>Call to arrange an initial conversation about your concern.</p></article>
+            <article class="process-step"><span>STEP 02</span><h3>Share your objective</h3><p>Explain what you hope to clarify and what matters most.</p></article>
+            <article class="process-step"><span>STEP 03</span><h3>Review the scope</h3><p>Discuss suitable options, boundaries, and expectations.</p></article>
+            <article class="process-step"><span>STEP 04</span><h3>Choose what comes next</h3><p>Decide whether to proceed after the discussion.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <div class="container faq-layout">
+          <div class="faq-intro">
+            <span class="eyebrow">Frequently asked questions</span>
+            <h2>Before you reach out.</h2>
+            <p>Every matter is different. A first conversation can help you understand what may be appropriate for your situation.</p>
+            <a class="button button-outline" href="#contact">Ask us directly <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Is my initial enquiry private?</summary>
+              <p>We treat enquiries discreetly. Share only what you are comfortable discussing during an initial conversation.</p>
+            </details>
+            <details>
+              <summary>What should I have ready before calling?</summary>
+              <p>You can start by explaining what you hope to clarify and any relevant timeline. There is no need to prepare a formal case file for the first conversation.</p>
+            </details>
+            <details>
+              <summary>Do I have to proceed after the first conversation?</summary>
+              <p>No. The initial discussion is an opportunity to explain your concern and consider possible next steps. You decide whether to proceed.</p>
+            </details>
+            <details>
+              <summary>How are services scoped?</summary>
+              <p>Scope depends on the specific enquiry. Appropriate next steps and expectations should be discussed and agreed before any work begins.</p>
+            </details>
+            <details>
+              <summary>Which locations do you serve?</summary>
+              <p>Current service areas listed on this site are Borivali, Indiranagar, Hyderabad, and Chennai. Call to discuss your location and enquiry.</p>
+            </details>
+            <details>
+              <summary>Will every request be accepted?</summary>
+              <p>No. Any work must be appropriate, within the law, and within an agreed scope. We can discuss your request during an initial conversation.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container contact-layout">
+          <div class="contact-copy">
+            <span class="eyebrow">Contact Defense</span>
+            <h2>Start with a straightforward conversation.</h2>
+            <p>For a discreet first discussion, call our team. We’ll listen, clarify your objective, and talk through appropriate next steps.</p>
+            <a class="phone-number" href="tel:+918431901998">+91 84319 01998</a>
+            <div><a class="button" href="tel:+918431901998">Call the agency <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <div class="contact-items">
+            <div class="contact-row"><strong>Phone</strong><span><a href="tel:+918431901998">+91 84319 01998</a></span></div>
+            <div class="contact-row"><strong>Service areas</strong><span>Borivali · Indiranagar · Hyderabad · Chennai</span></div>
+            <div class="contact-row"><strong>Enquiries</strong><span>Initial discussions by phone</span></div>
+            <p class="disclaimer">Service descriptions are general information, not a guarantee of results. All work is subject to an initial discussion, suitability, applicable law, and an agreed scope.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-row">
+        <span class="footer-brand">DEFENSE PRIVATE INVESTIGATIONS</span>
+        <span>Discreet investigative support · India</span>
+        <nav class="footer-links" aria-label="Footer navigation"><a href="#services">Services</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+      </div>
+    </footer>
+    <a class="button mobile-call" href="tel:+918431901998">Call Defense · +91 84319 01998</a>
+  </body>
+</html>
